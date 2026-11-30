@@ -1,0 +1,15 @@
+Python is a high-level programming language.
+It supports object-oriented, functional and
+procedural programming.
+
+Python is widely used in artificial intelligence,
+machine learning, data science and web development.
+
+Python supports multithreading and multiprocessing.
+The threading module provides thread-based concurrency.
+The multiprocessing module allows processes to
+execute independently.
+
+FastAPI is a modern Python web framework used
+to build APIs. It supports asynchronous programming
+and automatic API documentation.
